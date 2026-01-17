@@ -1,0 +1,39 @@
+###
+GET http://localhost:3000/api/users
+
+###
+GET http://localhost:3000/api/roles
+
+###
+POST http://localhost:3000/api/reservations
+Content-Type: application/json
+
+{
+  "CheckInDate": "2026-01-17",
+  "CheckOutDate": "2026-01-18",
+  "Status": "CONFIRMED",
+  "Notes": "ลูกค้าเข้าพักดึก"
+}
+###
+GET http://localhost:3000/api/products
+###
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+  "productid": "PR001",
+  "name": "Keyboard",
+  "price": 1500,
+  "cost": 1000,
+  "note": "Mechanical"
+}
+###
+POST http://localhost:3000/api/reservations
+Content-Type: application/json
+
+{
+  "CheckInDate": "2026-01-17",
+  "CheckOutDate": "2026-01-18",
+  "Status": "CONFIRMED",
+  "Notes": "ลูกค้าเข้าพักดึก"
+}
